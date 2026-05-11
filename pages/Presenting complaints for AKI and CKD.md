@@ -1,0 +1,13 @@
+- Generalized body weakness :
+	- Accumulation of uremic toxins
+	- Metabolic acidosis
+	- Electrolyte imbalance : Hyperkalemia (can cause muscle weakness and paralysis)
+	- Edema
+	- Underlying illness
+- Facial swelling (Periorbital) : Characteristic swelling of kidney diseases
+- Abdominal swelling (If observed make sure to rule out CLD)
+- Leg swelling (If observed make sure to rule out Heart failure)
+- Decline in urine output (Oliguria) : Due to impairment of renal function
+- Dyspnoea :
+	- Pulmonary edema
+	- Metabolic acidosis

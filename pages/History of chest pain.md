@@ -1,0 +1,23 @@
+- #[[History of pain]]
+- Character of chest pain
+	- Sharp with breathing indicates pleuritic chest pain and it is suggestive of
+		- #Pneumonia
+		- #Pleuritis
+		- #[[Pulmonary embolism]]
+	- Dull or constant indicates non-pleuritic chest pain and it is suggestive of
+		- Gastroesophageal reflux
+		- Cardiac causes
+			- #Angina
+			- #[[Myocardial infarction]]
+- Location of chest pain
+	- Localized chest pain is indicative of
+		- Musculoskeletal issue
+			- Rib fracture
+			- Costochondritis
+		- Pleural disease
+			- #Pneumonia
+	- Diffuse chest pain or heavy pressure sensation is suggestive of
+		- Myocardial ischemia or #Angina
+- Radiation of chest pain
+	- Chest pain radiating to the back, shoulders or arms is indicative of
+		- #[[Myocardial infarction]]

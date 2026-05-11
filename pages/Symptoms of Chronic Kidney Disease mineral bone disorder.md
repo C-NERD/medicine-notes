@@ -1,0 +1,9 @@
+- Bone symptoms; Due to calcium resorption activity of PTH:
+	- Bone pain
+	- Fractures
+	- Marrow fibrosis
+	- Osteoporosis
+- Systemic symptoms; Due to excess mobilization of calcium from bones:
+	- Cardiovascular disease
+	- Hypertension
+	- Pruritus: Deposition of calcium phosphate product on soft tissues like skin, Uremic pruritus secondary to hyperparathyroidism

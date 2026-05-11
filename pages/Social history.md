@@ -1,0 +1,11 @@
+- Number of children
+- Education level
+- Hx of use of recreational substances :
+	- Cigarette smoking
+	- Alcohol drinking
+	- Cocaine
+	- Etc.
+- Travel hx ; frequency, purpose, duration
+- Sexual hx ; Exposed, Extra Marital, Multiple sexual partners, Unprotected sex
+- Hobbies
+- Pets

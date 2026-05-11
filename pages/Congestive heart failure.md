@@ -1,0 +1,1 @@
+- Synonymous with #[[Heart failure]] (specifically the syndrome with peripheral and pulmonary congestion)

@@ -1,0 +1,18 @@
+- Ask for amount and frequency
+	- Small amount of blood is indicative of
+		- Chronic #Bronchitis
+		- #Bronchiectasis
+		- #Asthma
+	- Large volumes of blood is indicative of
+		- #Tuberculosis
+		- #[[Pulmonary embolism]]
+		- Lung cancer
+- Ask for associated symptoms
+	- Night sweats and weight loss
+		- To rule out night sweats due to weather
+			- Ask if patient sleeps with fan on
+		- Indicative of
+			- #Tuberculosis
+			- Lung cancer
+	- Fever is indicative of
+		- Infection such as #Pneumonia, #Bronchitis, #Tuberculosis

@@ -1,0 +1,6 @@
+- Exertional dyspnoea
+- #Orthopnea
+- #[[Paroxysmal nocturnal dyspnea (PND)]]
+- Fatigue
+- Peripheral ankle oedema
+- Source: Kumar & Clark's Clinical Medicine, 10th ed. p. 1072 (Box 30.22)

@@ -1,0 +1,17 @@
+- Examine the cervical nodes with the patient sitting
+- From **behind** the patient, examine in the anterior triangle:
+	- Submental
+	- Submandibular
+	- Pre-auricular
+	- Tonsillar
+	- Supraclavicular
+	- Deep cervical nodes
+- Palpate for the **scalene nodes**: place index finger between sternocleidomastoid and clavicle; ask patient to tilt head to same side; press firmly down towards the first rib
+- From the **front** of the patient, palpate:
+	- Posterior triangles
+	- Up the back of the neck
+	- Posterior auricular nodes
+	- Occipital nodes
+- For each node assess: site, size, mobility/fixation, consistency, tenderness
+- Normal nodes in adults are < 0.5 cm diameter and feel soft
+- Source: Macleod's Clinical Examination, 15th ed. pp. 37–38 (Fig. 3.27)

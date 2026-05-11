@@ -1,0 +1,13 @@
+- Characterise pain using the **SOCRATES** mnemonic:
+	- **S — Site**: where exactly is the pain?
+		- Somatic pain — often well localised (e.g. sprained ankle)
+		- Visceral pain — more diffuse (e.g. angina)
+	- **O — Onset**: when did it start? Sudden or gradual? Any associated circumstances?
+	- **C — Character**: sharp/dull, burning/tingling, boring/stabbing, crushing/tugging — use patient's own words
+	- **R — Radiation**: does the pain move anywhere? (e.g. diaphragmatic pain to shoulder tip via phrenic nerve)
+	- **A — Associated symptoms**: nausea, vomiting, fever, etc.
+	- **T — Timing**: episodic or continuous? Duration; frequency of attacks; changes in severity
+	- **E — Exacerbating and relieving factors**: positions, activities, medications
+	- **S — Severity**: ask patient to rate 1–10; effect on life (work, sleep, need for analgesia)
+- Distinguish **tenderness** (elicited by examiner) from **pain** (felt spontaneously by patient)
+- Source: Macleod's Clinical Examination, 15th ed. p. 12 (Box 2.2)

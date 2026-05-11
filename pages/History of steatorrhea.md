@@ -1,0 +1,15 @@
+- Definition: passage of fatty stools (excretion of > 7 g fat/day) — pale, bulky, offensive, oily, difficult to flush
+- Indicates **malabsorption** of fat
+- Causes:
+	- **Pancreatic insufficiency** — chronic pancreatitis, cystic fibrosis, pancreatic cancer
+	- **Biliary obstruction / cholestasis** — primary biliary cholangitis, biliary obstruction (gallstones, tumour)
+	- **Small bowel disease** — coeliac disease, tropical sprue, Crohn's disease, Whipple's disease, intestinal lymphangiectasia
+	- **Bacterial overgrowth** — blind loops, jejunal diverticulosis
+	- **Short bowel syndrome** — post-resection
+	- **Giardiasis** and other parasitic infestations
+- Associated features:
+	- Weight loss
+	- Abdominal cramps, bloating, flatulence
+	- Vitamin deficiencies (A, D, E, K — easy bruising, bone pain, neurological symptoms)
+	- Iron-deficiency anaemia (in coeliac disease)
+- Source: Macleod's Clinical Examination, 15th ed. Ch. 7; Kumar & Clark's Clinical Medicine, 10th ed. Ch. 32

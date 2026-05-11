@@ -1,0 +1,5 @@
+- Evidence by weight loss
+	- Loss of Temporalis muscle
+	- Prominent zygomatic, clavicular bones and ribs
+- Evidence by obesity
+- Evidence by generalized body swelling (#Anasarca)

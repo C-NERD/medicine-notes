@@ -1,0 +1,12 @@
+- Ask for onset of body swelling
+	- If started at birth
+		- Congenital #[[Nephrotic syndrome]]
+- Ask for nature of body swelling
+	- Generalized body swelling
+		- #[[Nephrotic syndrome]]
+		- Acute #glomerulonephritis
+		- Severe malnutrition
+		- #[[Chronic Liver Disease]]
+	- Localized body swelling;Is it increasing, Does it vary with time of day, Previous episodes of body swelling, Associated body swelling in other parts of the body
+- #[[History of fever]]
+- #[[History of urine]]

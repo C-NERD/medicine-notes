@@ -1,0 +1,24 @@
+- Ask for duration of dyspnea
+	- **Acute dyspnea (minutes - hours)** is suggestive of
+		- #[[Pulmonary embolism]]
+		- #Pneumothorax
+		- #Asthma exacerbation
+		- Acute pulmonary edema
+	- **Chronic dyspnea (months - years)** is suggestive of
+		- #[[Chronic Obstructive Pulmonary Disease (COPD)]]
+		- #[[Pulmonary fibrosis]]
+		- #[[Congestive heart failure]]
+- Ask for character of dyspnea
+	- **Exertion dyspnea** suggests
+		- #[[Heart failure]]
+		- #[[Chronic Obstructive Pulmonary Disease (COPD)]]
+		- #[[Pulmonary hypertension]]
+	- **Resting dyspnea** suggests
+		- Advanced #[[Heart failure]]
+		- Severe #Asthma
+		- #[[Pulmonary edema]]
+- Ask for exacerbating or relieving factors
+	- Is there #Orthopnea which is suggestive of
+		- Left sided #[[Heart failure]]
+	- Is there #[[Paroxysmal nocturnal dyspnea (PND)]] which is suggestive of
+		- #[[Heart failure]]

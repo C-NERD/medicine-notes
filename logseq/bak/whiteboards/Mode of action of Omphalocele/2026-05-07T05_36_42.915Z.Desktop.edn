@@ -1,0 +1,257 @@
+{:blocks (
+{:block/created-at 1755639246043
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:rotation 0
+:borderRadius 2
+:index 0
+:scale [1 1]
+:scaleLevel "lg"
+:fill ""
+:type "box"
+:size [640 384]
+:strokeType "line"
+:strokeWidth 3.2
+:opacity 1
+:label "Due to the difference in\n growth rate between the \nmid-gut loop and the abdominal\ncavity, the abdominal cavity is too small\nto accommodate the mid-gut loop. \nThe mid-gut loop is forced \nto herniate into the extra-embryonic \nspace within the umbilical cord \nduring the 6th - 10th weeks\nof embryonic development"
+:id "31331430-7d42-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill false
+:point [384 256]
+:fontSize 32
+:parentId "68a4e9ae-8c2d-48e6-b801-ee12327d2b47"
+:nonce 1755638371422
+:italic false}}
+:block/updated-at 1755639246043} 
+{:block/created-at 1755639268492
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:rotation 0
+:borderRadius 2
+:index 1
+:scale [1 1]
+:refs []
+:scaleLevel "lg"
+:fill ""
+:type "box"
+:size [640 248]
+:strokeType "line"
+:strokeWidth 3.2
+:opacity 1
+:label "By the 12th week of gestation, the \nmid-gut loops are back in the abdominal\ncavity"
+:id "27cdb980-7d43-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill false
+:point [1536 320]
+:fontSize 32
+:parentId "68a4e9ae-8c2d-48e6-b801-ee12327d2b47"
+:nonce 1755638784063
+:italic false}}
+:block/updated-at 1755639268492} 
+{:block/created-at 1755639268493
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:index 2
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 1
+:opacity 1
+:label ""
+:id "27ce07a0-7d43-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill true
+:point [1025 445.12]
+:fontSize 20
+:handles 
+{:start 
+{:id "start"
+:canBind true
+:point [0 1.77]
+:bindingId "27ce07a1-7d43-11f0-938b-4de1cfdbf627"}
+:end 
+{:id "end"
+:canBind true
+:point [507 0]
+:bindingId "27ce2eb0-7d43-11f0-938b-4de1cfdbf627"}}
+:decorations 
+{:end "arrow"}
+:parentId "68a4e9ae-8c2d-48e6-b801-ee12327d2b47"
+:nonce 1755638783405
+:italic false}}
+:block/updated-at 1755639268493} 
+{:block/created-at 1755639275035
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:isSizeLocked true
+:stroke ""
+:borderRadius 0
+:index 3
+:scale [1 1]
+:scaleLevel "lg"
+:fill ""
+:type "text"
+:size [329 49]
+:fontFamily "var(--ls-font-family)"
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:id "5727c3b0-7d43-11f0-938b-4de1cfdbf627"
+:padding 4
+:fontWeight 400
+:noFill true
+:point [1112 392]
+:lineHeight 1.2
+:fontSize 32
+:parentId "68a4e9ae-8c2d-48e6-b801-ee12327d2b47"
+:nonce 1755638862922
+:italic false
+:text "Normal Development"}}
+:block/updated-at 1755639275035} 
+{:block/created-at 1755639102027
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:rotation 0
+:borderRadius 2
+:index 4
+:scale [1 1]
+:refs []
+:scaleLevel "lg"
+:fill ""
+:type "box"
+:size [640 248]
+:strokeType "line"
+:strokeWidth 3.2
+:opacity 1
+:label "The mid-gut loops and maybe some other\nabdominal visceral fail to return into the\nabdominal cavity"
+:id "9853b970-7d43-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill false
+:point [384 896]
+:fontSize 32
+:parentId "68a4e9ae-8c2d-48e6-b801-ee12327d2b47"
+:nonce 1755638972383
+:italic false}}
+:block/updated-at 1755639102027} 
+{:block/created-at 1755639246044
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:index 5
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 1
+:opacity 1
+:label ""
+:id "9853e080-7d43-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill true
+:point [704 641]
+:fontSize 20
+:handles 
+{:start 
+{:id "start"
+:canBind true
+:point [0 0]
+:bindingId "9853e081-7d43-11f0-938b-4de1cfdbf627"}
+:end 
+{:id "end"
+:canBind true
+:point [0 251]
+:bindingId "98540790-7d43-11f0-938b-4de1cfdbf627"}}
+:decorations 
+{:end "arrow"}
+:parentId "68a4e9ae-8c2d-48e6-b801-ee12327d2b47"
+:nonce 1755638972115
+:italic false}}
+:block/updated-at 1755639246044} 
+{:block/created-at 1755639257412
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:isSizeLocked true
+:stroke ""
+:borderRadius 0
+:index 6
+:scale [1 1]
+:scaleLevel "lg"
+:fill ""
+:type "text"
+:size [210 49]
+:fontFamily "var(--ls-font-family)"
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:id "a4c7e550-7d43-11f0-938b-4de1cfdbf627"
+:padding 4
+:fontWeight 400
+:noFill true
+:point [712 736]
+:lineHeight 1.2
+:fontSize 32
+:parentId "68a4e9ae-8c2d-48e6-b801-ee12327d2b47"
+:nonce 1755638993289
+:italic false
+:text "Omphalocele"}}
+:block/updated-at 1755639257412})
+:pages (
+{:block/uuid #uuid "68a4e9ae-8c2d-48e6-b801-ee12327d2b47"
+:block/properties 
+{:ls-type :whiteboard-page
+:logseq.tldraw.page 
+{:id "68a4e9ae-8c2d-48e6-b801-ee12327d2b47"
+:name "mode of action of omphalocele"
+:bindings 
+{:27ce07a1-7d43-11f0-938b-4de1cfdbf627 
+{:id "27ce07a1-7d43-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "27ce07a0-7d43-11f0-938b-4de1cfdbf627"
+:toId "31331430-7d42-11f0-938b-4de1cfdbf627"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}
+:27ce2eb0-7d43-11f0-938b-4de1cfdbf627 
+{:id "27ce2eb0-7d43-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "27ce07a0-7d43-11f0-938b-4de1cfdbf627"
+:toId "27cdb980-7d43-11f0-938b-4de1cfdbf627"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}
+:9853e081-7d43-11f0-938b-4de1cfdbf627 
+{:id "9853e081-7d43-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "9853e080-7d43-11f0-938b-4de1cfdbf627"
+:toId "31331430-7d42-11f0-938b-4de1cfdbf627"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}
+:98540790-7d43-11f0-938b-4de1cfdbf627 
+{:id "98540790-7d43-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "9853e080-7d43-11f0-938b-4de1cfdbf627"
+:toId "9853b970-7d43-11f0-938b-4de1cfdbf627"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}}
+:nonce 1
+:assets []
+:shapes-index ("31331430-7d42-11f0-938b-4de1cfdbf627" "27cdb980-7d43-11f0-938b-4de1cfdbf627" "27ce07a0-7d43-11f0-938b-4de1cfdbf627" "5727c3b0-7d43-11f0-938b-4de1cfdbf627" "9853b970-7d43-11f0-938b-4de1cfdbf627" "9853e080-7d43-11f0-938b-4de1cfdbf627" "a4c7e550-7d43-11f0-938b-4de1cfdbf627")}}
+:block/updated-at 1755639275035
+:block/created-at 1755638190865
+:block/type "whiteboard"
+:block/name "mode of action of omphalocele"
+:block/original-name "Mode of action of Omphalocele"})}

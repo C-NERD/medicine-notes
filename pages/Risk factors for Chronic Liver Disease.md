@@ -1,0 +1,28 @@
+- Alcohol consumption
+- Viral hepatitis exposure:
+	- Childhood spent in countries where Hepatitis B or C is endemic
+	- Contaminated needles — unsafe tattoos, injecting drug use
+	- High-risk unprotected sexual activity
+	- Vertical transmission (mother-to-child)
+- Metabolic syndrome features (NAFLD risk):
+	- Obesity
+	- #[[Diabetes mellitus]]
+	- Dyslipidaemia / hypercholesterolaemia
+	- Gout
+- Autoimmune disease (autoimmune hepatitis, primary biliary cholangitis)
+- Family history:
+	- Liver disease
+	- Hereditary haemochromatosis
+	- Wilson's disease
+	- α1-antitrypsin deficiency
+- Hepatotoxic medications:
+	- Methotrexate
+	- Long-term paracetamol (especially in chronic liver disease)
+	- Recent antibiotic use causing cholestasis
+- Hepatic venous congestion (right-sided heart failure, Budd-Chiari syndrome)
+- Past medical history of any disease affecting liver, biliary tract, pancreas or gut
+- Tropical-context additions (Falase):
+	- Schistosomiasis (hepatic / portal vein involvement)
+	- Indigenous herbal preparations and concoctions (idiosyncratic hepatotoxicity)
+	- High background prevalence of HBV in West Africa
+- Source: Kumar & Clark's Clinical Medicine, 10th ed. p. 1262 (Box 34.1); p. 1289 (Box 34.14); Falase (liver and gastrointestinal tract chapter)

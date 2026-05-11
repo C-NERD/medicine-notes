@@ -1,0 +1,4 @@
+- A complication of advanced #Uremia in which accumulating uraemic toxins depress cerebral function
+- #[[Symptoms of uremic encephalopathy]]
+- Improves with adequate dialysis or transplantation
+- Source: Kumar & Clark's Clinical Medicine, 10th ed. p. 1340; p. 1395

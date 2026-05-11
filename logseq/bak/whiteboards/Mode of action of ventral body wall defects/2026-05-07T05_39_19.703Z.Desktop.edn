@@ -1,0 +1,800 @@
+{:blocks (
+{:block/created-at 1755640163031
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:rotation 0
+:borderRadius 2
+:index 0
+:scale [1 1]
+:scaleLevel "lg"
+:fill ""
+:type "box"
+:size [576 160]
+:strokeType "line"
+:strokeWidth 3.2
+:opacity 1
+:label "By the end of the 3rd week, intra-embryonic mesoderm \ndiffrentiates into; \n\nParaxial mesoderm (Somitomeres and Somites)\nIntermediate mesoderm (Urogenital system)\nLateral plate mesoderm (Body cavity)"
+:id "a8150290-7d45-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill false
+:point [160 288]
+:fontSize 32
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755639858106
+:italic false}}
+:block/updated-at 1755640163031} 
+{:block/created-at 1755640388448
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:rotation 0
+:borderRadius 2
+:index 1
+:scale [1 1]
+:refs []
+:scaleLevel "lg"
+:fill ""
+:type "box"
+:size [576 160]
+:strokeType "line"
+:strokeWidth 3.2
+:opacity 1
+:label "The lateral plate mesoderm has 2 layers;\n\nParietal (somatic) layer\nVisceral (splanchnic) layer"
+:id "a6d0f460-7d46-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill false
+:point [836 288]
+:fontSize 32
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755640284955
+:italic false}}
+:block/updated-at 1755640388448} 
+{:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:index 2
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 1
+:opacity 1
+:label ""
+:id "a6d14280-7d46-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill true
+:point [448 368]
+:fontSize 20
+:handles 
+{:start 
+{:id "start"
+:canBind true
+:point [0 0]
+:bindingId "a6d14281-7d46-11f0-938b-4de1cfdbf627"}
+:end 
+{:id "end"
+:canBind true
+:point [676 0]
+:bindingId "a6d14282-7d46-11f0-938b-4de1cfdbf627"}}
+:decorations 
+{:end "arrow"}
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755640284841
+:italic false}}
+:block/updated-at 1755640284845} 
+{:block/created-at 1755640576491
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:rotation 0
+:borderRadius 2
+:index 3
+:scale [1 1]
+:refs []
+:scaleLevel "lg"
+:fill ""
+:type "box"
+:size [576 160]
+:strokeType "line"
+:strokeWidth 3.2
+:opacity 1
+:label "The parietal layer together with the surface ectoderm\nforms the somatopleure\n\nThe splanchnic layer together with the endoderm \nforms the splanchnopleure"
+:id "ebc22f80-7d46-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill false
+:point [1512 288]
+:fontSize 32
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755640400746
+:italic false}}
+:block/updated-at 1755640576491} 
+{:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:index 4
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 1
+:opacity 1
+:label ""
+:id "ebc25690-7d46-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill true
+:point [1124 368]
+:fontSize 20
+:handles 
+{:start 
+{:id "start"
+:canBind true
+:point [0 0]
+:bindingId "ebc25691-7d46-11f0-938b-4de1cfdbf627"}
+:end 
+{:id "end"
+:canBind true
+:point [676 0]
+:bindingId "ebc25692-7d46-11f0-938b-4de1cfdbf627"}}
+:decorations 
+{:end "arrow"}
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755640400506
+:italic false}}
+:block/updated-at 1755640400510} 
+{:block/created-at 1755640947058
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:rotation 0
+:borderRadius 2
+:index 5
+:scale [1 1]
+:refs []
+:scaleLevel "lg"
+:fill ""
+:type "box"
+:size [576 160]
+:strokeType "line"
+:strokeWidth 3.2
+:opacity 1
+:label "During the 4th week the somatopleure forms\nthe 2 lateral body wall folds and progresses to close \nas they progress, the splanchnopleure also folds\nventrally and closes to form the gut tube"
+:id "81ee6640-7d47-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill false
+:point [2188 288]
+:fontSize 32
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755640652756
+:italic false}}
+:block/updated-at 1755640947058} 
+{:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:index 6
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 1
+:opacity 1
+:label ""
+:id "81ee8d50-7d47-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill true
+:point [1800 368]
+:fontSize 20
+:handles 
+{:start 
+{:id "start"
+:canBind true
+:point [0 0]
+:bindingId "81ee8d51-7d47-11f0-938b-4de1cfdbf627"}
+:end 
+{:id "end"
+:canBind true
+:point [676 0]
+:bindingId "81eeb460-7d47-11f0-938b-4de1cfdbf627"}}
+:decorations 
+{:end "arrow"}
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755640652454
+:italic false}}
+:block/updated-at 1755640652458} 
+{:block/created-at 1755641010772
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:index 8
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 1
+:opacity 1
+:label ""
+:id "42fc1760-7d48-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill true
+:point [2765 368]
+:fontSize 20
+:handles 
+{:start 
+{:id "start"
+:canBind true
+:point [0 0]
+:bindingId "42fc1761-7d48-11f0-938b-4de1cfdbf627"}
+:end 
+{:id "end"
+:canBind true
+:point [463 0]
+:bindingId "42fc3e70-7d48-11f0-938b-4de1cfdbf627"}}
+:decorations 
+{:end "arrow"}
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755640976437
+:italic false}}
+:block/updated-at 1755641010772} 
+{:block/created-at 1755641039451
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:rotation 0
+:borderRadius 2
+:index 7
+:scale [1 1]
+:refs []
+:scaleLevel "lg"
+:fill ""
+:type "box"
+:size [576 160]
+:strokeType "line"
+:strokeWidth 3.2
+:opacity 1
+:label "By the end of the 4th week. the ventral\nbody wall is closed"
+:id "42fbf050-7d48-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill false
+:point [3232 288]
+:fontSize 32
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755640976830
+:italic false}}
+:block/updated-at 1755641039451} 
+{:block/created-at 1755641058588
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:isSizeLocked true
+:stroke ""
+:borderRadius 0
+:index 9
+:scale [1 1]
+:scaleLevel "lg"
+:fill ""
+:type "text"
+:size [326 49]
+:fontFamily "var(--ls-font-family)"
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:id "6b6b5940-7d48-11f0-938b-4de1cfdbf627"
+:padding 4
+:fontWeight 400
+:noFill true
+:point [2824 320]
+:lineHeight 1.2
+:fontSize 32
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755641044303
+:italic false
+:text "Normal development"}}
+:block/updated-at 1755641058588} 
+{:block/created-at 1755641106507
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:index 11
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 1
+:opacity 1
+:label ""
+:id "80383550-7d48-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill true
+:point [2476.88 449]
+:fontSize 20
+:handles 
+{:start 
+{:id "start"
+:canBind true
+:point [0 0]
+:bindingId "80383551-7d48-11f0-938b-4de1cfdbf627"}
+:end 
+{:id "end"
+:canBind true
+:point [2.21 203]
+:bindingId "80383552-7d48-11f0-938b-4de1cfdbf627"}}
+:decorations 
+{:end "arrow"}
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755641079134
+:italic false}}
+:block/updated-at 1755641106507} 
+{:block/created-at 1755641177898
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:rotation 0
+:borderRadius 2
+:index 10
+:scale [1 1]
+:refs []
+:scaleLevel "lg"
+:fill ""
+:type "box"
+:size [576 160]
+:strokeType "line"
+:strokeWidth 3.2
+:opacity 1
+:label "Ventral body wall defects are\ncongenital anomalies that occurs\nwhen the ventral body wall fails to\nclose"
+:id "8037e730-7d48-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill false
+:point [2192 656]
+:fontSize 32
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755641079353
+:italic false}}
+:block/updated-at 1755641177898} 
+{:block/created-at 1755641123509
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:isSizeLocked true
+:stroke ""
+:borderRadius 0
+:index 12
+:scale [1 1]
+:scaleLevel "lg"
+:fill ""
+:type "text"
+:size [395 49]
+:fontFamily "var(--ls-font-family)"
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:id "94218f30-7d48-11f0-938b-4de1cfdbf627"
+:padding 4
+:fontWeight 400
+:noFill true
+:point [2496 544]
+:lineHeight 1.2
+:fontSize 32
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755641112515
+:italic false
+:text "Ventral body wall defects"}}
+:block/updated-at 1755641123509} 
+{:block/created-at 1755641186353
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:index 14
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 1
+:opacity 1
+:label ""
+:id "c022f880-7d48-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill true
+:point [2769 736]
+:fontSize 20
+:handles 
+{:start 
+{:id "start"
+:canBind true
+:point [0 0]
+:bindingId "c022f881-7d48-11f0-938b-4de1cfdbf627"}
+:end 
+{:id "end"
+:canBind true
+:point [95 0]
+:bindingId "c0231f90-7d48-11f0-938b-4de1cfdbf627"}}
+:decorations 
+{:end "arrow"}
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755641186314
+:italic false}}
+:block/updated-at 1755641186353} 
+{:block/created-at 1755641494404
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:rotation 0
+:borderRadius 2
+:index 13
+:scale [1 1]
+:refs []
+:scaleLevel "lg"
+:fill ""
+:type "box"
+:size [576 160]
+:strokeType "line"
+:strokeWidth 3.2
+:opacity 1
+:label "Ectopia cordis: when the lateral body wall\nfails to close along the midline of the thoracic\nregion. This causes the heart to lie outside\nthhe body cavity"
+:id "c022d170-7d48-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill false
+:point [2868 656]
+:fontSize 32
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755641186480
+:italic false}}
+:block/updated-at 1755641494404} 
+{:block/created-at 1755641434888
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:rotation 0
+:borderRadius 2
+:index 15
+:scale [1 1]
+:refs []
+:scaleLevel "lg"
+:fill ""
+:type "box"
+:size [576 160]
+:strokeType "line"
+:strokeWidth 3.2
+:opacity 1
+:label "Cantrell pentalogy: ectopia cordis, defects\nin anterior region of diaphragm, absence of\npericardium, defects in sternum and\nabdominal wall defects: exomphalos and \ngastroschisis"
+:id "0ff4a020-7d49-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill false
+:point [2868 916]
+:fontSize 32
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755641320461
+:italic false}}
+:block/updated-at 1755641434888} 
+{:block/created-at 1755641320270
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:index 16
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 1
+:opacity 1
+:label ""
+:id "0ff4c730-7d49-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill true
+:point [3156 817]
+:fontSize 20
+:handles 
+{:start 
+{:id "start"
+:canBind true
+:point [0 0]
+:bindingId "0ff4c731-7d49-11f0-938b-4de1cfdbf627"}
+:end 
+{:id "end"
+:canBind true
+:point [0 95]
+:bindingId "0ff4ee40-7d49-11f0-938b-4de1cfdbf627"}}
+:decorations 
+{:end "arrow"}
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755641320229
+:italic false}}
+:block/updated-at 1755641320270} 
+{:block/created-at 1755641515028
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:rotation 0
+:borderRadius 2
+:index 17
+:scale [1 1]
+:refs []
+:scaleLevel "lg"
+:fill ""
+:type "box"
+:size [576 160]
+:strokeType "line"
+:strokeWidth 3.2
+:opacity 1
+:label "Gastroschisis: when  ventral body wall fails\nto close in the abdominal region"
+:id "66b13720-7d49-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill false
+:point [2192 916]
+:fontSize 32
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755641465823
+:italic false}}
+:block/updated-at 1755641515028} 
+{:block/created-at 1755641465789
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:index 18
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 1
+:opacity 1
+:label ""
+:id "66b15e30-7d49-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill true
+:point [2480 817]
+:fontSize 20
+:handles 
+{:start 
+{:id "start"
+:canBind true
+:point [0 0]
+:bindingId "66b15e31-7d49-11f0-938b-4de1cfdbf627"}
+:end 
+{:id "end"
+:canBind true
+:point [0 95]
+:bindingId "66b15e32-7d49-11f0-938b-4de1cfdbf627"}}
+:decorations 
+{:end "arrow"}
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755641465748
+:italic false}}
+:block/updated-at 1755641465789} 
+{:block/created-at 1755641531083
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:index 20
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 1
+:opacity 1
+:label ""
+:id "8d9c9820-7d49-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill true
+:point [2096 736]
+:fontSize 20
+:handles 
+{:start 
+{:id "start"
+:canBind true
+:point [95 0]
+:bindingId "8d9c9821-7d49-11f0-938b-4de1cfdbf627"}
+:end 
+{:id "end"
+:canBind true
+:point [0 0]
+:bindingId "8d9c9822-7d49-11f0-938b-4de1cfdbf627"}}
+:decorations 
+{:end "arrow"}
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755641531043
+:italic false}}
+:block/updated-at 1755641531083} 
+{:block/created-at 1755641531082
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:rotation 0
+:borderRadius 2
+:index 19
+:scale [1 1]
+:refs []
+:scaleLevel "lg"
+:fill ""
+:type "box"
+:size [576 160]
+:strokeType "line"
+:strokeWidth 3.2
+:opacity 1
+:label ""
+:id "8d9c7110-7d49-11f0-938b-4de1cfdbf627"
+:fontWeight 400
+:noFill false
+:point [1516 656]
+:fontSize 32
+:parentId "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:nonce 1755641531041
+:italic false}}
+:block/updated-at 1755641531082})
+:pages (
+{:block/uuid #uuid "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:block/properties 
+{:ls-type :whiteboard-page
+:logseq.tldraw.page 
+{:id "68a4ef8a-c4fa-4c70-a27c-0c641e055880"
+:name "mode of action of ventral body wall defects"
+:bindings 
+{:c0231f90-7d48-11f0-938b-4de1cfdbf627 
+{:id "c0231f90-7d48-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "c022f880-7d48-11f0-938b-4de1cfdbf627"
+:toId "c022d170-7d48-11f0-938b-4de1cfdbf627"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}
+:81eeb460-7d47-11f0-938b-4de1cfdbf627 
+{:id "81eeb460-7d47-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "81ee8d50-7d47-11f0-938b-4de1cfdbf627"
+:toId "81ee6640-7d47-11f0-938b-4de1cfdbf627"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}
+:8d9c9822-7d49-11f0-938b-4de1cfdbf627 
+{:id "8d9c9822-7d49-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "8d9c9820-7d49-11f0-938b-4de1cfdbf627"
+:toId "8d9c7110-7d49-11f0-938b-4de1cfdbf627"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}
+:80383551-7d48-11f0-938b-4de1cfdbf627 
+{:id "80383551-7d48-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "80383550-7d48-11f0-938b-4de1cfdbf627"
+:toId "81ee6640-7d47-11f0-938b-4de1cfdbf627"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}
+:8d9c9821-7d49-11f0-938b-4de1cfdbf627 
+{:id "8d9c9821-7d49-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "8d9c9820-7d49-11f0-938b-4de1cfdbf627"
+:toId "8037e730-7d48-11f0-938b-4de1cfdbf627"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}
+:ebc25692-7d46-11f0-938b-4de1cfdbf627 
+{:id "ebc25692-7d46-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "ebc25690-7d46-11f0-938b-4de1cfdbf627"
+:toId "ebc22f80-7d46-11f0-938b-4de1cfdbf627"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}
+:66b15e32-7d49-11f0-938b-4de1cfdbf627 
+{:id "66b15e32-7d49-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "66b15e30-7d49-11f0-938b-4de1cfdbf627"
+:toId "66b13720-7d49-11f0-938b-4de1cfdbf627"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}
+:0ff4c731-7d49-11f0-938b-4de1cfdbf627 
+{:id "0ff4c731-7d49-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "0ff4c730-7d49-11f0-938b-4de1cfdbf627"
+:toId "c022d170-7d48-11f0-938b-4de1cfdbf627"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}
+:a6d14281-7d46-11f0-938b-4de1cfdbf627 
+{:id "a6d14281-7d46-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "a6d14280-7d46-11f0-938b-4de1cfdbf627"
+:toId "a8150290-7d45-11f0-938b-4de1cfdbf627"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}
+:80383552-7d48-11f0-938b-4de1cfdbf627 
+{:id "80383552-7d48-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "80383550-7d48-11f0-938b-4de1cfdbf627"
+:toId "8037e730-7d48-11f0-938b-4de1cfdbf627"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}
+:42fc3e70-7d48-11f0-938b-4de1cfdbf627 
+{:id "42fc3e70-7d48-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "42fc1760-7d48-11f0-938b-4de1cfdbf627"
+:toId "42fbf050-7d48-11f0-938b-4de1cfdbf627"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}
+:ebc25691-7d46-11f0-938b-4de1cfdbf627 
+{:id "ebc25691-7d46-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "ebc25690-7d46-11f0-938b-4de1cfdbf627"
+:toId "a6d0f460-7d46-11f0-938b-4de1cfdbf627"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}
+:a6d14282-7d46-11f0-938b-4de1cfdbf627 
+{:id "a6d14282-7d46-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "a6d14280-7d46-11f0-938b-4de1cfdbf627"
+:toId "a6d0f460-7d46-11f0-938b-4de1cfdbf627"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}
+:0ff4ee40-7d49-11f0-938b-4de1cfdbf627 
+{:id "0ff4ee40-7d49-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "0ff4c730-7d49-11f0-938b-4de1cfdbf627"
+:toId "0ff4a020-7d49-11f0-938b-4de1cfdbf627"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}
+:42fc1761-7d48-11f0-938b-4de1cfdbf627 
+{:id "42fc1761-7d48-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "42fc1760-7d48-11f0-938b-4de1cfdbf627"
+:toId "81ee6640-7d47-11f0-938b-4de1cfdbf627"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}
+:c022f881-7d48-11f0-938b-4de1cfdbf627 
+{:id "c022f881-7d48-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "c022f880-7d48-11f0-938b-4de1cfdbf627"
+:toId "8037e730-7d48-11f0-938b-4de1cfdbf627"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}
+:81ee8d51-7d47-11f0-938b-4de1cfdbf627 
+{:id "81ee8d51-7d47-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "81ee8d50-7d47-11f0-938b-4de1cfdbf627"
+:toId "ebc22f80-7d46-11f0-938b-4de1cfdbf627"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}
+:66b15e31-7d49-11f0-938b-4de1cfdbf627 
+{:id "66b15e31-7d49-11f0-938b-4de1cfdbf627"
+:type "line"
+:fromId "66b15e30-7d49-11f0-938b-4de1cfdbf627"
+:toId "8037e730-7d48-11f0-938b-4de1cfdbf627"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}}
+:nonce 1
+:assets []
+:shapes-index ("a8150290-7d45-11f0-938b-4de1cfdbf627" "a6d0f460-7d46-11f0-938b-4de1cfdbf627" "a6d14280-7d46-11f0-938b-4de1cfdbf627" "ebc22f80-7d46-11f0-938b-4de1cfdbf627" "ebc25690-7d46-11f0-938b-4de1cfdbf627" "81ee6640-7d47-11f0-938b-4de1cfdbf627" "81ee8d50-7d47-11f0-938b-4de1cfdbf627" "42fbf050-7d48-11f0-938b-4de1cfdbf627" "42fc1760-7d48-11f0-938b-4de1cfdbf627" "6b6b5940-7d48-11f0-938b-4de1cfdbf627" "8037e730-7d48-11f0-938b-4de1cfdbf627" "80383550-7d48-11f0-938b-4de1cfdbf627" "94218f30-7d48-11f0-938b-4de1cfdbf627" "c022d170-7d48-11f0-938b-4de1cfdbf627" "c022f880-7d48-11f0-938b-4de1cfdbf627" "0ff4a020-7d49-11f0-938b-4de1cfdbf627" "0ff4c730-7d49-11f0-938b-4de1cfdbf627" "66b13720-7d49-11f0-938b-4de1cfdbf627" "66b15e30-7d49-11f0-938b-4de1cfdbf627" "8d9c7110-7d49-11f0-938b-4de1cfdbf627" "8d9c9820-7d49-11f0-938b-4de1cfdbf627")}}
+:block/updated-at 1755641531098
+:block/created-at 1755639690509
+:block/type "whiteboard"
+:block/name "mode of action of ventral body wall defects"
+:block/original-name "Mode of action of ventral body wall defects"})}

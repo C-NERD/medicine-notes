@@ -1,0 +1,722 @@
+{:blocks (
+{:block/created-at 1749717628251
+:block/properties
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape
+{:isSizeLocked true
+:stroke ""
+:borderRadius 0
+:index 0
+:scale [1 1]
+:scaleLevel "md"
+:fill ""
+:type "text"
+:size [1500 80]
+:fontFamily "var(--ls-font-family)"
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:id "c4000001-aaaa-bbbb-cccc-000000000001"
+:padding 4
+:fontWeight 700
+:noFill true
+:point [1380 80]
+:lineHeight 1.2
+:fontSize 56
+:parentId "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:nonce 1
+:italic false
+:text "CKD - Mineral Bone Disorder Pathway"}}
+:block/updated-at 1749717628252}
+{:block/created-at 1749717628251
+:block/properties
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape
+{:isSizeLocked true
+:stroke ""
+:borderRadius 0
+:index 1
+:scale [1 1]
+:scaleLevel "md"
+:fill ""
+:type "text"
+:size [600 50]
+:fontFamily "var(--ls-font-family)"
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:id "c4000002-aaaa-bbbb-cccc-000000000002"
+:padding 4
+:fontWeight 600
+:noFill true
+:point [1640 200]
+:lineHeight 1.2
+:fontSize 36
+:parentId "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:nonce 1
+:italic false
+:text "Compensatory mechanism"}}
+:block/updated-at 1749717628252}
+{:block/created-at 1749717628251
+:block/properties
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape
+{:isSizeLocked true
+:stroke ""
+:borderRadius 0
+:index 2
+:scale [1 1]
+:scaleLevel "md"
+:fill ""
+:type "text"
+:size [400 50]
+:fontFamily "var(--ls-font-family)"
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:id "c4000003-aaaa-bbbb-cccc-000000000003"
+:padding 4
+:fontWeight 600
+:noFill true
+:point [200 720]
+:lineHeight 1.2
+:fontSize 36
+:parentId "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:nonce 1
+:italic false
+:text "Main pathway"}}
+:block/updated-at 1749717628252}
+{:block/created-at 1749716627508
+:block/properties
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape
+{:blockType "P"
+:stroke ""
+:collapsed false
+:borderRadius 12
+:index 3
+:scale [1 1]
+:pageId "Chronic Kidney Disease (CKD)"
+:scaleLevel "md"
+:fill ""
+:compact false
+:isAutoResizing true
+:type "logseq-portal"
+:size [560 240]
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:id "b4000001-aaaa-bbbb-cccc-000000000001"
+:noFill false
+:point [200 800]
+:parentId "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:collapsedHeight 0
+:nonce 1}}
+:block/updated-at 1749716627509}
+{:block/created-at 1749717116684
+:block/properties
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape
+{:stroke ""
+:rotation 0
+:borderRadius 12
+:index 4
+:scale [1 1]
+:scaleLevel "md"
+:fill ""
+:type "box"
+:size [560 240]
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:label "Retention of phosphate\ndue to reduced GFR"
+:id "b4000002-aaaa-bbbb-cccc-000000000002"
+:fontWeight 400
+:noFill false
+:point [920 800]
+:fontSize 22
+:parentId "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:nonce 1
+:italic false}}
+:block/updated-at 1749717116685}
+{:block/created-at 1749716816047
+:block/properties
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape
+{:stroke ""
+:borderRadius 12
+:index 5
+:scale [1 1]
+:scaleLevel "md"
+:fill ""
+:type "box"
+:size [560 240]
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:label "Secretion of Fibroblast\nGrowth Factor 23 by\nosteocytes and osteoblasts"
+:id "b4000003-aaaa-bbbb-cccc-000000000003"
+:fontWeight 400
+:noFill false
+:point [1640 800]
+:fontSize 22
+:parentId "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:nonce 1
+:italic false}}
+:block/updated-at 1749716816048}
+{:block/created-at 1749717100876
+:block/properties
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape
+{:stroke ""
+:rotation 0
+:borderRadius 12
+:index 6
+:scale [1 1]
+:scaleLevel "md"
+:fill ""
+:type "box"
+:size [560 240]
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:label "FGF23 stimulates remaining\nhealthy nephrons to increase\nexcretion of phosphate"
+:id "b4000004-aaaa-bbbb-cccc-000000000004"
+:fontWeight 400
+:noFill false
+:point [1640 280]
+:fontSize 22
+:parentId "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:nonce 1
+:italic false}}
+:block/updated-at 1749717100877}
+{:block/created-at 1749717105965
+:block/properties
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape
+{:stroke ""
+:rotation 0
+:borderRadius 12
+:index 7
+:scale [1 1]
+:scaleLevel "md"
+:fill ""
+:type "box"
+:size [560 240]
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:label "FGF23 inhibits vitD activation\nand promotes vitD metabolism"
+:id "b4000005-aaaa-bbbb-cccc-000000000005"
+:fontWeight 400
+:noFill false
+:point [2360 800]
+:fontSize 22
+:parentId "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:nonce 1
+:italic false}}
+:block/updated-at 1749717105966}
+{:block/created-at 1749717241455
+:block/properties
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape
+{:stroke ""
+:borderRadius 12
+:index 8
+:scale [1 1]
+:scaleLevel "md"
+:fill ""
+:type "box"
+:size [560 240]
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:label "Since vitD is responsible for\nintestinal absorption of calcium\nand phosphate, deficiency of\nvitD results in deficiency of calcium"
+:id "b4000006-aaaa-bbbb-cccc-000000000006"
+:fontWeight 400
+:noFill false
+:point [3080 800]
+:fontSize 22
+:parentId "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:nonce 1
+:italic false}}
+:block/updated-at 1749717241456}
+{:block/created-at 1749717541643
+:block/properties
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape
+{:stroke ""
+:rotation 0
+:borderRadius 12
+:index 9
+:scale [1 1]
+:scaleLevel "md"
+:fill ""
+:type "box"
+:size [560 240]
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:label "Calcium deficiency and\nhyperphosphatemia cause\nparathyroid hyperplasia,\nresulting in hyperparathyroidism\nin an attempt to raise serum\ncalcium levels"
+:id "b4000007-aaaa-bbbb-cccc-000000000007"
+:fontWeight 400
+:noFill false
+:point [3800 800]
+:fontSize 22
+:parentId "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:nonce 1
+:italic false}}
+:block/updated-at 1749717541644}
+{:block/created-at 1749717628251
+:block/properties
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape
+{:blockType "P"
+:stroke ""
+:collapsed false
+:borderRadius 12
+:index 10
+:scale [1 1]
+:pageId "Symptoms of Chronic Kidney Disease mineral bone disorder"
+:scaleLevel "md"
+:fill ""
+:compact false
+:isAutoResizing true
+:type "logseq-portal"
+:size [560 240]
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:id "b4000008-aaaa-bbbb-cccc-000000000008"
+:noFill false
+:point [4520 800]
+:parentId "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:collapsedHeight 0
+:nonce 1}}
+:block/updated-at 1749717628252}
+{:block/created-at 1749717628251
+:block/properties
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape
+{:stroke ""
+:index 11
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:label ""
+:id "e4000001-aaaa-bbbb-cccc-000000000001"
+:fontWeight 400
+:noFill true
+:point [760 920]
+:fontSize 20
+:handles
+{:start
+{:id "start"
+:canBind true
+:point [0 0]
+:bindingId "d4000011-aaaa-bbbb-cccc-000000000011"}
+:end
+{:id "end"
+:canBind true
+:point [160 0]
+:bindingId "d4000012-aaaa-bbbb-cccc-000000000012"}}
+:decorations
+{:end "arrow"}
+:parentId "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:nonce 1
+:italic false}}
+:block/updated-at 1749717628252}
+{:block/created-at 1749717628251
+:block/properties
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape
+{:stroke ""
+:index 12
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:label ""
+:id "e4000002-aaaa-bbbb-cccc-000000000002"
+:fontWeight 400
+:noFill true
+:point [1480 920]
+:fontSize 20
+:handles
+{:start
+{:id "start"
+:canBind true
+:point [0 0]
+:bindingId "d4000021-aaaa-bbbb-cccc-000000000021"}
+:end
+{:id "end"
+:canBind true
+:point [160 0]
+:bindingId "d4000022-aaaa-bbbb-cccc-000000000022"}}
+:decorations
+{:end "arrow"}
+:parentId "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:nonce 1
+:italic false}}
+:block/updated-at 1749717628252}
+{:block/created-at 1749717628251
+:block/properties
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape
+{:stroke ""
+:index 13
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:label ""
+:id "e4000003-aaaa-bbbb-cccc-000000000003"
+:fontWeight 400
+:noFill true
+:point [1920 800]
+:fontSize 20
+:handles
+{:start
+{:id "start"
+:canBind true
+:point [0 0]
+:bindingId "d4000031-aaaa-bbbb-cccc-000000000031"}
+:end
+{:id "end"
+:canBind true
+:point [0 -280]
+:bindingId "d4000032-aaaa-bbbb-cccc-000000000032"}}
+:decorations
+{:end "arrow"}
+:parentId "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:nonce 1
+:italic false}}
+:block/updated-at 1749717628252}
+{:block/created-at 1749717628251
+:block/properties
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape
+{:stroke ""
+:index 14
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:label ""
+:id "e4000004-aaaa-bbbb-cccc-000000000004"
+:fontWeight 400
+:noFill true
+:point [2200 920]
+:fontSize 20
+:handles
+{:start
+{:id "start"
+:canBind true
+:point [0 0]
+:bindingId "d4000041-aaaa-bbbb-cccc-000000000041"}
+:end
+{:id "end"
+:canBind true
+:point [160 0]
+:bindingId "d4000042-aaaa-bbbb-cccc-000000000042"}}
+:decorations
+{:end "arrow"}
+:parentId "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:nonce 1
+:italic false}}
+:block/updated-at 1749717628252}
+{:block/created-at 1749717628251
+:block/properties
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape
+{:stroke ""
+:index 15
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:label ""
+:id "e4000005-aaaa-bbbb-cccc-000000000005"
+:fontWeight 400
+:noFill true
+:point [2920 920]
+:fontSize 20
+:handles
+{:start
+{:id "start"
+:canBind true
+:point [0 0]
+:bindingId "d4000051-aaaa-bbbb-cccc-000000000051"}
+:end
+{:id "end"
+:canBind true
+:point [160 0]
+:bindingId "d4000052-aaaa-bbbb-cccc-000000000052"}}
+:decorations
+{:end "arrow"}
+:parentId "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:nonce 1
+:italic false}}
+:block/updated-at 1749717628252}
+{:block/created-at 1749717628251
+:block/properties
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape
+{:stroke ""
+:index 16
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:label ""
+:id "e4000006-aaaa-bbbb-cccc-000000000006"
+:fontWeight 400
+:noFill true
+:point [3640 920]
+:fontSize 20
+:handles
+{:start
+{:id "start"
+:canBind true
+:point [0 0]
+:bindingId "d4000061-aaaa-bbbb-cccc-000000000061"}
+:end
+{:id "end"
+:canBind true
+:point [160 0]
+:bindingId "d4000062-aaaa-bbbb-cccc-000000000062"}}
+:decorations
+{:end "arrow"}
+:parentId "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:nonce 1
+:italic false}}
+:block/updated-at 1749717628252}
+{:block/created-at 1749717628251
+:block/properties
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape
+{:stroke ""
+:index 17
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:label ""
+:id "e4000007-aaaa-bbbb-cccc-000000000007"
+:fontWeight 400
+:noFill true
+:point [2200 400]
+:fontSize 20
+:handles
+{:start
+{:id "start"
+:canBind true
+:point [0 0]
+:bindingId "d4000071-aaaa-bbbb-cccc-000000000071"}
+:end
+{:id "end"
+:canBind true
+:point [1880 520]
+:bindingId "d4000072-aaaa-bbbb-cccc-000000000072"}}
+:decorations
+{:end "arrow"}
+:parentId "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:nonce 1
+:italic false}}
+:block/updated-at 1749717628252}
+{:block/created-at 1749717628251
+:block/properties
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape
+{:stroke ""
+:index 18
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:label ""
+:id "e4000008-aaaa-bbbb-cccc-000000000008"
+:fontWeight 400
+:noFill true
+:point [4360 920]
+:fontSize 20
+:handles
+{:start
+{:id "start"
+:canBind true
+:point [0 0]
+:bindingId "d4000081-aaaa-bbbb-cccc-000000000081"}
+:end
+{:id "end"
+:canBind true
+:point [160 0]
+:bindingId "d4000082-aaaa-bbbb-cccc-000000000082"}}
+:decorations
+{:end "arrow"}
+:parentId "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:nonce 1
+:italic false}}
+:block/updated-at 1749717628252})
+:pages (
+{:block/uuid #uuid "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:block/properties
+{:ls-type :whiteboard-page
+:logseq.tldraw.page
+{:id "684a8df7-de7b-4925-b697-3346d3e7aafe"
+:name "progression of ckd mineral bone disorder"
+:bindings
+{:d4000011-aaaa-bbbb-cccc-000000000011
+{:id "d4000011-aaaa-bbbb-cccc-000000000011"
+:type "line"
+:fromId "e4000001-aaaa-bbbb-cccc-000000000001"
+:toId "b4000001-aaaa-bbbb-cccc-000000000001"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}
+:d4000012-aaaa-bbbb-cccc-000000000012
+{:id "d4000012-aaaa-bbbb-cccc-000000000012"
+:type "line"
+:fromId "e4000001-aaaa-bbbb-cccc-000000000001"
+:toId "b4000002-aaaa-bbbb-cccc-000000000002"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}
+:d4000021-aaaa-bbbb-cccc-000000000021
+{:id "d4000021-aaaa-bbbb-cccc-000000000021"
+:type "line"
+:fromId "e4000002-aaaa-bbbb-cccc-000000000002"
+:toId "b4000002-aaaa-bbbb-cccc-000000000002"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}
+:d4000022-aaaa-bbbb-cccc-000000000022
+{:id "d4000022-aaaa-bbbb-cccc-000000000022"
+:type "line"
+:fromId "e4000002-aaaa-bbbb-cccc-000000000002"
+:toId "b4000003-aaaa-bbbb-cccc-000000000003"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}
+:d4000031-aaaa-bbbb-cccc-000000000031
+{:id "d4000031-aaaa-bbbb-cccc-000000000031"
+:type "line"
+:fromId "e4000003-aaaa-bbbb-cccc-000000000003"
+:toId "b4000003-aaaa-bbbb-cccc-000000000003"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}
+:d4000032-aaaa-bbbb-cccc-000000000032
+{:id "d4000032-aaaa-bbbb-cccc-000000000032"
+:type "line"
+:fromId "e4000003-aaaa-bbbb-cccc-000000000003"
+:toId "b4000004-aaaa-bbbb-cccc-000000000004"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}
+:d4000041-aaaa-bbbb-cccc-000000000041
+{:id "d4000041-aaaa-bbbb-cccc-000000000041"
+:type "line"
+:fromId "e4000004-aaaa-bbbb-cccc-000000000004"
+:toId "b4000003-aaaa-bbbb-cccc-000000000003"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}
+:d4000042-aaaa-bbbb-cccc-000000000042
+{:id "d4000042-aaaa-bbbb-cccc-000000000042"
+:type "line"
+:fromId "e4000004-aaaa-bbbb-cccc-000000000004"
+:toId "b4000005-aaaa-bbbb-cccc-000000000005"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}
+:d4000051-aaaa-bbbb-cccc-000000000051
+{:id "d4000051-aaaa-bbbb-cccc-000000000051"
+:type "line"
+:fromId "e4000005-aaaa-bbbb-cccc-000000000005"
+:toId "b4000005-aaaa-bbbb-cccc-000000000005"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}
+:d4000052-aaaa-bbbb-cccc-000000000052
+{:id "d4000052-aaaa-bbbb-cccc-000000000052"
+:type "line"
+:fromId "e4000005-aaaa-bbbb-cccc-000000000005"
+:toId "b4000006-aaaa-bbbb-cccc-000000000006"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}
+:d4000061-aaaa-bbbb-cccc-000000000061
+{:id "d4000061-aaaa-bbbb-cccc-000000000061"
+:type "line"
+:fromId "e4000006-aaaa-bbbb-cccc-000000000006"
+:toId "b4000006-aaaa-bbbb-cccc-000000000006"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}
+:d4000062-aaaa-bbbb-cccc-000000000062
+{:id "d4000062-aaaa-bbbb-cccc-000000000062"
+:type "line"
+:fromId "e4000006-aaaa-bbbb-cccc-000000000006"
+:toId "b4000007-aaaa-bbbb-cccc-000000000007"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}
+:d4000071-aaaa-bbbb-cccc-000000000071
+{:id "d4000071-aaaa-bbbb-cccc-000000000071"
+:type "line"
+:fromId "e4000007-aaaa-bbbb-cccc-000000000007"
+:toId "b4000004-aaaa-bbbb-cccc-000000000004"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}
+:d4000072-aaaa-bbbb-cccc-000000000072
+{:id "d4000072-aaaa-bbbb-cccc-000000000072"
+:type "line"
+:fromId "e4000007-aaaa-bbbb-cccc-000000000007"
+:toId "b4000007-aaaa-bbbb-cccc-000000000007"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}
+:d4000081-aaaa-bbbb-cccc-000000000081
+{:id "d4000081-aaaa-bbbb-cccc-000000000081"
+:type "line"
+:fromId "e4000008-aaaa-bbbb-cccc-000000000008"
+:toId "b4000007-aaaa-bbbb-cccc-000000000007"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}
+:d4000082-aaaa-bbbb-cccc-000000000082
+{:id "d4000082-aaaa-bbbb-cccc-000000000082"
+:type "line"
+:fromId "e4000008-aaaa-bbbb-cccc-000000000008"
+:toId "b4000008-aaaa-bbbb-cccc-000000000008"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}}
+:nonce 1
+:assets []
+:shapes-index ("c4000001-aaaa-bbbb-cccc-000000000001" "c4000002-aaaa-bbbb-cccc-000000000002" "c4000003-aaaa-bbbb-cccc-000000000003" "b4000001-aaaa-bbbb-cccc-000000000001" "b4000002-aaaa-bbbb-cccc-000000000002" "b4000003-aaaa-bbbb-cccc-000000000003" "b4000004-aaaa-bbbb-cccc-000000000004" "b4000005-aaaa-bbbb-cccc-000000000005" "b4000006-aaaa-bbbb-cccc-000000000006" "b4000007-aaaa-bbbb-cccc-000000000007" "b4000008-aaaa-bbbb-cccc-000000000008" "e4000001-aaaa-bbbb-cccc-000000000001" "e4000002-aaaa-bbbb-cccc-000000000002" "e4000003-aaaa-bbbb-cccc-000000000003" "e4000004-aaaa-bbbb-cccc-000000000004" "e4000005-aaaa-bbbb-cccc-000000000005" "e4000006-aaaa-bbbb-cccc-000000000006" "e4000007-aaaa-bbbb-cccc-000000000007" "e4000008-aaaa-bbbb-cccc-000000000008")}}
+:block/journal? false
+:block/updated-at 1749717628252
+:block/created-at 1749716471279
+:block/format :markdown
+:block/type "whiteboard"
+:block/name "progression of ckd mineral bone disorder"
+:block/original-name "Progression of CKD mineral bone disorder"})}

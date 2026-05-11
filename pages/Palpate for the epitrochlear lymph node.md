@@ -1,0 +1,8 @@
+- For the **right epitrochlear node**: support the patient's right wrist with your **left hand**, hold their partially flexed elbow with your right hand, and use your **right thumb** to feel for the node above the medial epicondyle of the humerus
+- Examine the **left epitrochlear node** with your left thumb (mirror image)
+- Causes of epitrochlear lymphadenopathy include:
+	- Local infection in the hand or forearm
+	- Lymphoma
+	- HIV infection
+	- Secondary syphilis
+- Source: Macleod's Clinical Examination, 15th ed. p. 38 (Fig. 3.28B)

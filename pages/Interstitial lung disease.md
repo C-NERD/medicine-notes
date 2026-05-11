@@ -1,0 +1,16 @@
+- Heterogeneous group of conditions also referred to as **diffuse parenchymal lung diseases**, accounting for about 15% of respiratory practice
+- Includes the idiopathic interstitial pneumonias:
+	- #[[Pulmonary fibrosis]] / Idiopathic pulmonary fibrosis (IPF) — most common
+	- Desquamative interstitial pneumonia (DIP)
+	- Respiratory bronchiolitis interstitial lung disease (RBILD)
+	- Acute interstitial pneumonia (AIP) — Hamman-Rich syndrome
+	- Non-specific interstitial pneumonia (NSIP)
+	- Cryptogenic organizing pneumonia (COP)
+	- Lymphoid interstitial pneumonia (LIP)
+- Other ILDs: sarcoidosis, hypersensitivity pneumonitis (extrinsic allergic alveolitis), connective-tissue-disease–associated ILD, drug-induced (e.g. amiodarone, methotrexate, nitrofurantoin), pneumoconioses
+- Common features:
+	- Progressive dyspnoea
+	- Dry cough
+	- Bibasal crackles
+	- Restrictive pattern on PFTs
+- Source: Kumar & Clark's Clinical Medicine, 10th ed. pp. 986–989

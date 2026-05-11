@@ -1,0 +1,19 @@
+- Generalized body weakness : Maybe associated with loss of appetite, bone pains and easy fatigability
+- Facial swelling : Noticed by others, Prominent early in the morning, Starts in the periorbital region and progresses to the whole face, regresses as the day goes by
+- Oliguria :
+	- #[[Frothy urine]]
+	- #Hematuria : indicative of AGN
+	- #[[Symptoms of Chronic Kidney Disease mineral bone disorder]]
+	- #[[Symptoms of uremia]]
+- Bilateral leg swelling : Initially around the ankle joint, progresses to include the entire leg and maybe the abdomen
+- #[[History of abdominal swelling]] :
+	- If pain is present take #[[History of pain]]
+	- Take hx of :
+		- #Jaundice
+		- #[[History of constipation]]
+		- #[[History of diarrhoea]]
+		- #[[History of steatorrhea]]
+		- #Tenesmus
+		- #Haematochezia or #Melena
+- #[[History of dyspnea]] :
+	- Rule out #[[Symptoms of heart failure]]

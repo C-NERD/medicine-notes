@@ -1,0 +1,22 @@
+- Apply #[[History of pain]] / SOCRATES, with these specifics:
+- Onset:
+	- Thunderclap (peak severity within seconds–minutes) — subarachnoid haemorrhage; reversible cerebral vasoconstriction syndrome
+	- Sudden — meningitis, intracerebral haemorrhage
+	- Gradual — tension-type, migraine, raised ICP, temporal arteritis
+- Pattern over time:
+	- Episodic — migraine, cluster, tension
+	- Continuous and progressive — raised ICP, mass lesion, chronic meningitis
+	- Daily morning headache (worse on coughing/straining/bending) — raised ICP
+- Character:
+	- Throbbing — migraine
+	- Tight band — tension-type
+	- Sharp/stabbing — neuralgia, cluster
+- Associated features:
+	- Aura, photophobia, phonophobia, nausea, vomiting — migraine
+	- Neck stiffness, fever, photophobia — meningitis
+	- Visual disturbance, vomiting on waking — raised ICP
+	- Jaw claudication, scalp tenderness, age > 50 — temporal arteritis
+	- Focal neurological deficit — vascular event, mass
+	- Lacrimation, nasal congestion, conjunctival injection (autonomic) — cluster headache
+- Red flags ('SNOOP'): Systemic features, Neurological signs, Onset thunderclap, Older age (> 50), Pattern change
+- Source: Macleod's Clinical Examination, 15th ed. Ch. 16; Kumar & Clark's Clinical Medicine, 10th ed. Ch. 25

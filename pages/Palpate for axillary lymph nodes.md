@@ -1,0 +1,8 @@
+- Examine with the patient sitting
+- For the **right axilla**: support the patient's right arm with your right arm to relax the shoulder muscles; explore the axilla with your left hand (mirror image for the left side)
+- Gently place your fingertips into the apex of the axilla, then draw them downwards, feeling in turn:
+	- Medial wall
+	- Anterior wall
+	- Posterior wall
+- Assess: site, size, fixation, consistency, tenderness
+- Source: Macleod's Clinical Examination, 15th ed. p. 38 (Fig. 3.28A)

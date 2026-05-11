@@ -1,0 +1,8 @@
+- Observe for bossing of skull (bulging or prominence of parts of the skull bone)
+	- Frontal bossing
+	- Parietal bossing
+	- Occipital bossing
+		- Common in
+			- #[[Sickle cell disease]]
+			- #Rickets in older people
+			- #[[Paget disease]] of the bone

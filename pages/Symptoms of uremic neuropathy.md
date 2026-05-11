@@ -1,0 +1,13 @@
+- Sensory symptoms:
+	- Distal numbness and tingling
+	- Burning sensation in feet
+	- Restless legs syndrome
+- Motor symptoms (advanced disease):
+	- Distal weakness
+	- Muscle wasting
+- Stocking-and-glove distribution (peripheral polyneuropathy)
+- Autonomic features:
+	- Postural hypotension
+	- Erectile dysfunction
+- Improves with adequate dialysis or transplantation
+- Source: Kumar & Clark's Clinical Medicine, 10th ed. p. 1340; p. 1395

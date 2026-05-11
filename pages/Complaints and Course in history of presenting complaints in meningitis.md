@@ -1,0 +1,13 @@
+- #[[History of fever]]:
+	- Low grade recurrent fever lasting days to weeks with no relieving factors and not associated with chills and rigors
+- #[[History of headache]]
+	- Generalized, continuous and non-radiating described as throbbing in nature and not associated with stress, noise and time of day
+	- Severe enough to prevent patient from sleeping
+	- Associated with hx of
+		- Neck stiffness
+		- Photophobia
+		- Drowsiness
+		- Irrational talks
+- #[[History of vomiting]]
+	- Projectile, non bilous, non bloody containing recently ingested food
+	- Associated with loss of appetite and weight loss

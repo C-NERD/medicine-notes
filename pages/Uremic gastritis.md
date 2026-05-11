@@ -1,0 +1,3 @@
+- A complication of advanced #Uremia. Oesophagitis, gastritis and peptic ulceration are all common in uraemia, partly due to hypergastrinaemia
+- #[[Symptoms of Uremic gastritis]]
+- Source: Kumar & Clark's Clinical Medicine, 10th ed. pp. 1340, 1395

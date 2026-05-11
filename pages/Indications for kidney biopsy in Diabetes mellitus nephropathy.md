@@ -1,0 +1,9 @@
+- Renal biopsy is considered when a **non-diabetic cause of nephropathy is suspected** in a patient with diabetes. Clinical features that should raise this suspicion:
+	- Atypical history (e.g., short duration of diabetes, especially < 5 years, before onset of nephropathy)
+	- Absence of diabetic retinopathy (retinopathy is usually, but not invariably, present in diabetic nephropathy)
+	- #Hematuria with red cell casts in urine (active urinary sediment)
+	- Rapid decline in renal function
+	- Heavy proteinuria with otherwise atypical presentation
+	- Absence of other chronic manifestations of diabetes mellitus
+- NOTE: Renal biopsy is rarely necessary or helpful when the presentation is typical for diabetic nephropathy.
+- Source: Kumar & Clark's Clinical Medicine, 10th ed. p. 730; Internal Medicine Handbook, 3rd ed. p. 219

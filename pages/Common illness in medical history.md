@@ -1,0 +1,10 @@
+- DM
+- Asthma
+- Epilepsy (Seizures)
+- SCD
+- Heart disease
+- Hypertension
+- PKD
+- CKD
+- CLD
+- Hemophilia

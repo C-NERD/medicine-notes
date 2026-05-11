@@ -1,0 +1,6 @@
+- Also called ?
+	- Kimmelstiel-Wilson syndrome
+- Other etiologies of Nodular sclerosis are ?
+	- Amyloidosis
+	- Light chain deposition
+	- Idiopathic

@@ -1,0 +1,9 @@
+- Mental slowing
+- Clouding of consciousness
+- Insomnia
+- Restless legs syndrome
+- Severe cases:
+	- Seizures
+	- Myoclonic twitching
+	- Coma
+- Source: Kumar & Clark's Clinical Medicine, 10th ed. p. 1340

@@ -1,0 +1,15 @@
+- Palpate the lymph nodes against bone prominences
+- Rub the lymph nodes gently in a circular motion
+- For each node, assess: size, position, shape, consistency, mobility, tenderness, and whether it is isolated, coalesced or **matted** (as in tuberculosis)
+- **Significant lymphadenopathy** (Guide IM):
+	- Lymph node size > 1–1.5 cm
+	- Inguinal nodes are an exception — significant if > 2 cm
+	- **Epitrochlear nodes of any size are significant**
+- **Generalised lymphadenopathy**: significant lymph node swelling in **≥ 2 non-contiguous sites**; said to be **persistent** if lasting > 3 months
+- **Worrisome features**:
+	- Cervical node > 2 cm
+	- Supraclavicular location
+	- Lack of an associated infectious explanation
+	- Hard or fixed node
+- Inflammation of the overlying skin and pain usually imply an **infective aetiology**; malignant lymphadenopathy is typically **not tender**
+- Source: The Guide - Internal Medicine (Examination of lymph nodes); Macleod's Clinical Examination, 15th ed. pp. 36–38

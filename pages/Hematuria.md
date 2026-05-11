@@ -1,0 +1,24 @@
+- Definition: presence of blood in urine (microscopic — only on dipstick/microscopy; or macroscopic — visible)
+- Manifestations:
+	- Coca-cola or smoky / tea-coloured urine — usually glomerular origin (acute nephritic syndrome, post-streptococcal GN, IgA nephropathy)
+	- Frank red urine — lower urinary tract source
+- Pattern of haematuria within micturition (Falase):
+	- **Initial haematuria** (at the start of micturition) — usually due to urethritis
+	- **Total haematuria** (uniformly blood-stained) — kidney or ureter source
+	- **Terminal haematuria** (at the end of micturition) — bladder disease, particularly **vesical schistosomiasis**
+- Painful vs painless:
+	- **Painless haematuria** — renal, vesical or prostatic disease (think malignancy in the elderly)
+	- **Painful haematuria** — passage of stone, infection, glomerulonephritis
+- Tropical-context Ddx (Falase):
+	- Vesical (urinary) schistosomiasis — endemic; classically terminal haematuria
+	- #[[Sickle cell disease]] / sickle cell trait — profuse painless haematuria from renal papillary necrosis, usually self-limiting, confined to one kidney
+	- G6PD deficiency-related haemolysis (with oxidising drugs e.g. sulphonamides, primaquine) — may give the appearance of haematuria (haemoglobinuria)
+- Differential for red urine that is **not** haematuria:
+	- Haemoglobinuria — intravascular haemolysis (mismatched transfusion, blackwater fever)
+	- Myoglobinuria — crush injury, sea-snake bite
+	- Beeturia, food dyes, drugs (rifampicin, phenazopyridine)
+- Investigations:
+	- Urine microscopy (dysmorphic RBCs and red cell casts → glomerular origin)
+	- Urinalysis, MC&S
+	- Imaging (USS, CT urogram), cystoscopy as indicated
+- Source: Kumar & Clark's Clinical Medicine, 10th ed. pp. 1349–1350; Falase Ch. 4 (The Kidney and the Urinary Tract)

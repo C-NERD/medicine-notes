@@ -1,0 +1,9 @@
+- Microvascular complication of #[[Diabetes mellitus]] — leading cause of blindness in working-age adults
+- Stages:
+	- **Background retinopathy** — microaneurysms, dot/blot haemorrhages, hard exudates
+	- **Pre-proliferative retinopathy** — cotton-wool spots, venous beading, intraretinal microvascular abnormalities (IRMA)
+	- **Proliferative retinopathy** — neovascularisation (new vessels at disc or elsewhere); risk of vitreous haemorrhage and retinal detachment
+	- **Maculopathy** — exudates, oedema or ischaemia at the macula; main cause of visual loss in type 2 diabetes
+- Risk increases with duration of diabetes, poor glycaemic control, hypertension, pregnancy
+- All patients should be screened annually
+- Source: Kumar & Clark's Clinical Medicine, 10th ed. pp. 727–729 (Box 23.22)

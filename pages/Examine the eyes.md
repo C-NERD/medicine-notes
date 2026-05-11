@@ -1,0 +1,4 @@
+- Examine for conjuctival #Pallor
+- Examine for scleral #Icterus
+- Observe for #Exophthalmos
+- Observe for #Ptosis

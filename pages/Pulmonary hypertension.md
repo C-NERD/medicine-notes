@@ -1,0 +1,16 @@
+- Defined as a mean pulmonary artery pressure of > 25 mmHg measured by right heart catheterization
+- Causes:
+	- Primary (idiopathic) pulmonary hypertension
+	- Secondary to:
+		- Left-sided heart disease (most common)
+		- Chronic lung disease — #[[Chronic Obstructive Pulmonary Disease (COPD)]], #[[Pulmonary fibrosis]], #[[Interstitial lung disease]]
+		- Recurrent #[[Pulmonary embolism]]
+		- #[[Sickle cell disease]] (~10% of patients)
+		- Connective tissue disease (e.g. systemic sclerosis)
+- Symptoms:
+	- Progressive exertional dyspnoea
+	- Fatigue
+	- Syncope on exertion
+	- Chest pain
+- Signs of right heart failure: raised JVP, peripheral oedema, hepatomegaly, ascites
+- Source: Kumar & Clark's Clinical Medicine, 10th ed. p. 346; p. 1063

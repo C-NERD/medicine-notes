@@ -1,0 +1,14 @@
+- Hypertension
+- #[[Diabetes mellitus]]
+- Heart failure
+- Obstructive Nephropathy
+- Polycystic Kidney Disease
+- Malignancy
+- Family history of CKD
+- History of AKI
+- Drug abuse:
+	- Herbal concotion
+	- Rifampicin
+	- Lithium
+	- #[[Non Steroidal Anti Inflammatory Drugs (NSAIDs)]]
+	- #[[Proton pump inhibitors]]

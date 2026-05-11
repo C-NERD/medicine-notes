@@ -1,0 +1,30 @@
+- Ask if cough is productive
+	- **Indications of productive cough**
+		- #Bronchitis
+		- #Pneumonia
+		- #[[Chronic Obstructive Pulmonary Disease (COPD)]]
+		- Lung abscess
+	- **Indications of dry cough**
+		- #Asthma
+		- Upper airway irritation
+		- Early stages of #[[Interstitial lung disease]]
+- Ask for duration of cough
+	- **Acute cough (< 3 weeks)** suggests infection such as
+		- Common cold
+		- #Pneumonia
+		- #Tuberculosis
+	- **Subacute (3 - 8 weeks)**
+	- **Chronic cough (> 8 weeks)** suggests
+		- #[[Chronic Obstructive Pulmonary Disease (COPD)]]
+		- #Asthma
+		- #[[Gastroesophageal reflux disease (GERD)]]
+- Ask for association with other symptoms
+	- #Haemoptysis association suggests
+		- #Tuberculosis
+		- #[[Pulmonary embolism]]
+		- #Bronchiectasis
+		- Lung cancer
+	- If worse at night, might be suggestive of
+		- #Asthma
+		- #[[Gastroesophageal reflux disease (GERD)]]
+		- #[[Heart failure]]

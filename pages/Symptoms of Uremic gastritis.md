@@ -1,0 +1,7 @@
+- Loss of appetite (anorexia)
+- Nausea
+- Vomiting
+- Loss of weight
+- Hiccup
+- Upper GI bleeding (in severe cases — peptic ulceration is common in uraemia, partly due to hypergastrinaemia)
+- Source: Kumar & Clark's Clinical Medicine, 10th ed. p. 1340; p. 1395

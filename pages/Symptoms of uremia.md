@@ -1,0 +1,20 @@
+- Uremic #encephalopathy
+  id:: 684a8c4b-3107-4225-8016-9b2d155f80a5
+- Uremic #Neuropathy
+- Uremic #Gastritis
+- Uremic pruritus (itching)
+- Peripheral edema
+- Bone pain (due to #[[CKD mineral bone disorder]])
+- #Malaise
+- Additional features (Guide IM):
+	- Weakness, fatigue, weight loss
+	- Nausea, vomiting, anorexia, GI bleeding, hiccups, diarrhoea
+	- Drowsiness, poor concentration, headache, confusion, irritability, stupor, seizures
+	- Chest pain, pericardial friction rub
+	- Skin frost (urea crystals on skin), scratch marks, purpura, terry nails
+	- Corneal calcification
+	- Tremors, muscle cramps, restless legs syndrome
+	- Amenorrhoea, erectile dysfunction
+	- Paraesthesia, foot drop, postural hypotension
+- Symptoms typically appear when serum urea > 40 mmol/L; however, many patients develop uraemic symptoms at lower levels
+- Source: The Guide - Internal Medicine (CKD chapter); Kumar & Clark's Clinical Medicine, 10th ed. p. 1340

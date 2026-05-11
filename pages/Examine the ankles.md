@@ -1,0 +1,15 @@
+- Inspect both ankles for:
+	- Swelling
+	- Skin changes (pigmentation, ulceration, varicose eczema)
+	- Scars
+- Test for **pitting oedema**:
+	- Press firmly with the thumb over the medial malleolus or over the tibia for ~10 seconds
+	- Release and observe for an indentation that slowly refills
+	- Note the level to which oedema extends (ankle, mid-calf, knee, sacral, thigh, generalized — anasarca)
+- Pitting oedema suggests:
+	- Heart failure
+	- Hypoalbuminaemia (#[[Nephrotic syndrome]], #[[Chronic Liver Disease]], malnutrition)
+	- Venous insufficiency
+	- Lymphoedema (typically non-pitting, brawny)
+- Palpate dorsalis pedis and posterior tibial pulses
+- Source: Macleod's Clinical Examination, 15th ed. (cardiovascular and general examination chapters)

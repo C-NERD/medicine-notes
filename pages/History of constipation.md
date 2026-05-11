@@ -1,0 +1,17 @@
+- Definition: infrequent (< 3/week), difficult or incomplete bowel evacuation
+- Duration: acute (suggests obstruction) vs chronic
+- Stool character: hard, lumpy, small-calibre, presence of blood/mucus
+- Frequency: usual vs current bowel habit; change is the more important feature
+- Associated features:
+	- Abdominal pain, distension (apply #[[History of abdominal swelling]])
+	- Vomiting, anorexia, weight loss
+	- Tenesmus, rectal bleeding (carcinoma, haemorrhoids, anal fissure)
+	- Pencil-thin stool (left-sided colonic stenosis)
+- Causes to consider:
+	- Functional / IBS, dietary fibre lack, dehydration
+	- Drugs — opioids, anticholinergics, calcium-channel blockers, iron, antacids
+	- Mechanical obstruction — colorectal cancer, stricture, hernia
+	- Metabolic — hypothyroidism, hypercalcaemia, hypokalaemia
+	- Neurological — Parkinson's, MS, spinal cord lesions, autonomic neuropathy
+	- Hirschsprung's disease (children)
+- Source: Macleod's Clinical Examination, 15th ed. Ch. 7; Kumar & Clark's Clinical Medicine, 10th ed. Ch. 32

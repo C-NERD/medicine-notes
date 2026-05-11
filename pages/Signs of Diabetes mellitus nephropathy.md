@@ -1,0 +1,14 @@
+- Body swelling (peripheral and periorbital edema)
+	- May progress to nephrotic-range edema when proteinuria is heavy
+- New onset or worsening hypertension
+- #[[Frothy urine]] (proteinuria — initially microalbuminuria, later overt proteinuria)
+- Pallor (normochromic normocytic anaemia)
+- Signs of co-existing diabetic complications (usually but not invariably present):
+	- Diabetic retinopathy (on fundoscopy)
+	- Diabetic peripheral neuropathy
+	- Peripheral vascular disease / diabetic foot
+- Late features (end-stage):
+	- Signs of #Uremia
+	- Reduced urine output
+	- Rising plasma creatinine and falling eGFR
+- Source: Kumar & Clark's Clinical Medicine, 10th ed. pp. 729–730

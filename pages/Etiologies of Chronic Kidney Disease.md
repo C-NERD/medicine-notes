@@ -1,0 +1,23 @@
+- Diabetes mellitus : Most common etiology in the world
+- Hypertension : Most common etiology in Nigeria
+- Chronic glomerulonephritis ;  Most common etiology in young people:
+	- Primary glomerulonephritis : Kidney is the primary target of immune system
+	- Secondary glomerulonephritis ; secondary to:
+		- Systemic Lupus Erythematosus (Lupus nephritis)
+		- Vasculitis
+- Obstructive uropathy :
+	- Cacinoma of bladder (Ca bladder): Can be caused by urinary schistosomiasis
+	- Urethral caliculi
+- Obstructive nephropathy secondary to obstructive uropathy
+- Sickle cell disease : sickle shaped cells blocking afferent renal arteries
+- Renal artery stenosis (may be secondary to renal artery sclerosis)
+- Severe obesity
+- HIV associated nephropathy
+- Females:
+	- Ca cervix
+	- Female fibroids
+- Males:
+	- BPH
+	- Ca prostate
+	- Posterior urethral valve (Congenital)
+- Source: Kumar & Clark's Clinical Medicine, 10th ed. Ch. 36; The Guide - Internal Medicine (CKD chapter); Falase (kidney and urinary tract — schistosomiasis, sickle-cell trait, vesical schistosomiasis as tropical contributors)

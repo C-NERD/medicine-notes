@@ -1,0 +1,8 @@
+- Hypertension is **usually asymptomatic** — symptoms are uncommon outside of a hypertensive emergency
+- When present:
+	- Headaches
+	- Visual disturbance
+	- Epistaxis
+	- Dizziness
+- Hypertensive emergency may present with neurological symptoms
+- Source: Kumar & Clark's Clinical Medicine, 10th ed. pp. 1134, 1144

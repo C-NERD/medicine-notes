@@ -1,0 +1,4 @@
+- A peripheral polyneuropathy that complicates advanced #Uremia and improves with adequate dialysis or transplantation
+- #[[Symptoms of uremic neuropathy]]
+- Should be differentiated from #[[Diabetes mellitus neuropathy]] in patients with both CKD and DM
+- Source: Kumar & Clark's Clinical Medicine, 10th ed. p. 1340; p. 1395

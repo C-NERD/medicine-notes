@@ -1,0 +1,14 @@
+- Observe the lips for central #Cyanosis and #Cheilitis
+	- ![lip_cyanosis](assets/cyanosis/lip_cyanosis.png)
+- Check for pallor, cyanosis, dehydration, #[[Oral thrush]], ulcer, #Halitosis
+	- Ask the patient to open his mouth
+	- Ask the patient to protrude his tongue
+	- Ask the patient to raise his tongue
+- Indicators of oral pallor are
+	- Pale gums, buccal mucosa and tongue
+- Indicators of oral cyanosis are
+	- Bluish discoloration of the tongue, gums and buccal mucosa
+- Indicators of oral dehydration are
+	- Absence of pool saliva at the floor of the mouth
+	- Presence of fissures on the dorsum of the tongue
+	- Thick viscous saliva

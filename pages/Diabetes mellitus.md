@@ -1,0 +1,15 @@
+- A metabolic disorder of multiple aetiology characterized by chronic hyperglycaemia with disturbances of carbohydrate, fat and protein metabolism resulting from defects in insulin secretion, insulin action, or both
+- The **most common endocrine disorder in the tropics** and worldwide (Falase)
+- Main types:
+	- Type 1 — autoimmune destruction of pancreatic β-cells; absolute insulin deficiency
+	- Type 2 — insulin resistance with relative insulin deficiency
+	- Gestational diabetes
+	- Other specific types (e.g. MODY, secondary to pancreatic disease, drugs, endocrinopathies)
+- #[[Symptoms of diabetes]]
+- #[[Complications of Diabetes mellitus]]
+- Diagnosis (any one of):
+	- Fasting plasma glucose ≥ 7.0 mmol/L (126 mg/dL)
+	- 2-h plasma glucose ≥ 11.1 mmol/L (200 mg/dL) on OGTT
+	- HbA1c ≥ 6.5% (48 mmol/mol)
+	- Random plasma glucose ≥ 11.1 mmol/L with classical symptoms
+- Source: Kumar & Clark's Clinical Medicine, 10th ed. Ch. 23; Falase Ch. 5 (The Endocrine System)

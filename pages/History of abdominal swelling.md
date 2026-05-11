@@ -1,0 +1,21 @@
+- The 'Six Fs' of abdominal distension:
+	- **Fat** — obesity
+	- **Fluid** — ascites (#[[Chronic Liver Disease]], heart failure, nephrotic syndrome, malignancy, TB peritonitis)
+	- **Faeces** — constipation, obstruction
+	- **Flatus** — intestinal obstruction, ileus
+	- **Foetus** — pregnancy
+	- **Filthy big tumour** — ovarian, hepatic, splenic, retroperitoneal mass
+- Onset:
+	- Sudden — obstruction, ruptured viscus, intra-abdominal bleed
+	- Gradual — ascites, mass, pregnancy
+- Generalized vs localized
+- Variation:
+	- Worse postprandially — obstruction, IBS
+	- Better after passing flatus/stool — obstruction, IBS
+- Associated symptoms:
+	- Pain (apply #[[History of pain]])
+	- #[[History of vomiting]]
+	- #[[History of constipation]] / #[[History of diarrhoea]]
+	- Jaundice, weight loss
+	- Leg/ankle swelling (right heart failure, hypoalbuminaemia)
+- Source: Macleod's Clinical Examination, 15th ed. Ch. 7

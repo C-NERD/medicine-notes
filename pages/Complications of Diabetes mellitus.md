@@ -1,0 +1,4 @@
+- #[[Diabetes mellitus neuropathy]]
+- #[[Diabetes mellitus nephropathy]]
+- #[[Diabetes mellitus retinopathy]]
+- #[[Diabetes mellitus ketoacidosis]]
